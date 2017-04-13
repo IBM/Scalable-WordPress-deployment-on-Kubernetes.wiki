@@ -20,17 +20,21 @@ With Bluemix Container Service, we could easily create Kubernetes clusters to ma
 
 ## Flow and Diagram
 
-![alt text][logo]
-
-[logo]: https://github.com/IBM/wordpress-sample/blob/master/image/wiki.png
+![](https://github.com/IBM/kubernetes-container-service-wordpress-deployment/blob/master/images/kube-wordpress.png)
 
 1. The user interacts with WordPress via the web interface. The WordPress containers could separate the traffic to each of its container using the LoadBalancer. Each WordPress container will response to its users via HTTP/HTTPS.
 
-2. Each time users post to any WordPress container, WordPress will post the changes to MySQL database. MySQL database then will store the post data into persistent disks to maintain safe and secure. 
+2. When users post to any WordPress container, WordPress will typically post the changes to MySQL database. MySQL database then will store the post data into persistent disks to maintain safe and secure. In addition to MySQL container, Compose MySQL service from Bluemix can be used as well. After authentication and authorization are done, Wordpress user information like password (encrypted with MD5), email address etc. created and stored in MySQL. In addition, website, blogs, tags, categories stored in MySQL. 
 
-3. When the MySQL container is dead, the MySQL service will restart the container and recover all the data from the persistent disks. When any WordPress container is dead, LoadBalancer will move its traffic to other containers and restart the dead container. 
+3. User can also upload themes, plugins, images, documents. Any non-textual data – PDFs, videos, MP3s, etc. can also be uploaded
 
-4. Administrators can monitor and scale the WordPress website via the Kubernetes cluster. Administrators can also monitor and manage multiple Kubernetes clusters via Bluemix Container Service at the same time.
+4. Themes, plugins, PDFs, videos, MP3s, etc. are stored in persistent volume attached to the Wordpress pod
+
+5. User accesses the WordPress website or blog. The WordPress core (can be thought of as WordPress’ brain) calls the required PHP scripts starting with index.php
+
+6. Wordpress reaches out to MySQL database to retrieve website, blogs, tags, categories etc.
+
+7. Wordpress core then retrieves themes, documents, images etc from persistent volume, combines it with data retrieved from database and presents the page to the end user.
 
 ## Components
 
