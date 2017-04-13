@@ -14,7 +14,9 @@ By **Animesh Singh, Tommy Lee**
 
 This journey showcases the full power of Kubernetes clusters and shows how can we deploy the world's most popular website framework on top of world's most popular container orchestration platform. We provide a full roadmap for hosting Wordpress on Kubernetes Cluster from IBM Bluemix Container Service. Each component runs in a separate container or group of containers.
 
-WordPress represents a typical multi-tier app and each component will have its own container(s). The WordPress containers will be the frontend tier and the MySQL container will be the database/backend tier for WordPress. In addition to using MySQL container, Compose for MySQL service from Bluemix can be used as a backend for WordPress. We show how service credentials from Bluemix service can be used from within a Kubernetes pod.
+WordPress represents a typical multi-tier app and each component will have its own container(s). The WordPress containers will be the frontend tier and the MySQL container will be the database/backend tier for WordPress. 
+
+In addition to using MySQL container, Compose for MySQL service from Bluemix can be used as a backend for WordPress. IBM Compose for MySQL makes MySQL even better by managing it for you. This includes offering an easy, auto-scaling deployment system which delivers high availability and redundancy, automated no-stop backups and much more. 
 
 With Bluemix Container Service, we could easily create Kubernetes clusters to manage and monitor our containers. Applications can be migrated and deployed to Kubernetes clusters with high scalability and manageability. All the images within the containers are created by Docker.
 
