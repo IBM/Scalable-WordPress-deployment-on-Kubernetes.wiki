@@ -8,7 +8,7 @@ WordPress is the the most popular website management or blogging system in use o
 
 Of the 54 million projects on GitHub, Kubernetes is in the top 10 by the number of unique developers contributing code. Kubernetes has more pull requests and issues comments than any other project on Github. How do we bring these two giant open source projects together?
 
-By Animesh Singh, Tommy Lee
+By **Animesh Singh, Tommy Lee**
 
 ## Overview
 
