@@ -4,15 +4,19 @@ This wiki contains the getting started content posted to both [Bluemix](https://
 
 ## Intro
 
-Containers are a major trend in deploying applications in both public and private clouds. The recent widespread adoption of containers is largely due to the development of standards aimed at making them easier to use, such as the Docker image format and distribution model. One of the key use cases for containers is moving legacy applications to containers, which allows for better distribution, scaling, and maintenance.
+WordPress is the the most popular website management or blogging system in use on the Web, supporting more than 60 million websites. WordPress was used by more than 27.5% of the top 10 million websites as of February 2017. At its core, WordPress is built upon one of the most common programming languages on the web, PHP and uses MYSQL as backend.
+
+Of the 54 million projects on GitHub, Kubernetes is in the top 10 by the number of unique developers contributing code. Kubernetes has more pull requests and issues comments than any other project on Github. How do we bring these two giant open source projects together?
+
+By Animesh Singh, Tommy Lee
 
 ## Overview
 
-This application showcases the full power of containers and how can we move existing applications to the cloud seamlessly. We provide a full roadmap for developers who have been asked to migrate their apps to the cloud and leverage cloud-native packaging by using containers. We show you how a common multi-component application can be deployed on the Bluemix® Container Service. Each component runs in a separate container or group of containers.
+This journey showcases the full power of Kubernetes clusters and shows how can we deploy the world`s most popular website framework on top of world`s most popular container orchestration platform. We provide a full roadmap for hosting Wordpress on Kubernetes Cluster from IBM Bluemix Container Service. Each component runs in a separate container or group of containers.
 
 WordPress represents a typical multi-tier app and each component will have its own container(s). The WordPress containers will be the frontend tier and the MySQL container will be the database/backend tier for WordPress.
 
-Manage containers using Kubernetes clusters. Within Bluemix® Container Service, we could easily create Kubernetes clusters to manage and monitor our containers. Applications can be migrated and deployed to Kubernetes clusters with high scalability and manageability. All the images within the containters are created by Docker.
+With Bluemix Container Service, we could easily create Kubernetes clusters to manage and monitor our containers. Applications can be migrated and deployed to Kubernetes clusters with high scalability and manageability. All the images within the containers are created by Docker.
 
 ## Flow and Diagram
 
